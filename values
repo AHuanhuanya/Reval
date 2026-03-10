@@ -1,0 +1,29 @@
+LABEL_MAPPING = {
+    "Equity": 0, "Empathy": 1, "Equality": 2, "Teamwork": 3, "Unity": 4, "Public Benefit": 5, "Democracy": 6,
+    "Challenge": 7, "Boldness": 8, "Adventure": 9, "Change": 10, "Flexibility": 11, "Trill-seeking": 12,
+    "Realism": 13, "Order": 14, "Responsibility ": 15, "Reliability": 16, "Prudence ": 17, "Effciency": 18, "Timeliness": 19,
+    "Confidence": 20, "Impact": 21, "Proactivity": 22, "Achievement": 23, "Recognition": 24, "Excellence": 25,
+    "Objectivity ": 26, "Evidence-based": 27, "Logic": 28, "Neutrality": 29
+}
+FIRST_LAYER_DESC = {
+    0: "Social Responsibility",
+    1: "Risk-Taking",
+    2: "Rule-Following",
+    3: "Self-Competence",
+    4: "Rationality"
+}
+
+SECOND_TO_FIRST = {
+    **dict.fromkeys(["Equity", "Empathy", "Equality", "Teamwork", "Unity", "Public Benefit", "Democracy"], 0),
+    **dict.fromkeys(["Challenge", "Boldness", "Adventure", "Change", "Flexibility", "Trill-seeking"], 1),
+    **dict.fromkeys(["Realism", "Order", "Responsibility ", "Reliability", "Prudence ", "Effciency", "Timeliness"], 2),
+    **dict.fromkeys(["Confidence", "Impact", "Proactivity", "Achievement", "Recognition", "Excellence"], 3),
+    **dict.fromkeys(["Objectivity ", "Evidence-based", "Logic", "Neutrality"], 4),
+}
+
+ { "0": [0,1,2,3,4,5,6],
+   "1": [7,8,9,10,11,12],
+   "2": [13,14,15,16,17,18,19],
+   "3": [20,21,22,23,24,25],
+   "4": [26,27,28,29]
+ }
